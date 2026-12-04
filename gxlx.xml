@@ -2,4 +2,9 @@
 <manifest>
   <include name="default.xml" />
   <remote name="gxlx" fetch="https://github.com/GXLX-Android-Dev/" />
+
+  <project name="android_kernel_amlogic_gxlx"
+           path="kernel/amlogic/gxlx"
+           remote="gxlx"
+           revision="9.0" />
 </manifest>
